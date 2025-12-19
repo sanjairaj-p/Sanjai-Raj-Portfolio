@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 1 | My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#projects" class="active-link">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Project Hero Section -->
+    <section class="project-hero1">
+      <div class="overlay">
+        <h1 class="project-title1">Smart Food Billing Software</h1>
+        <p class="project-subtitle1">
+          A Food Billing Software designed to simplify hotel billing
+          using food images and intuitive interaction.
+        </p>
+        <button
+          class="project-btn"
+          onclick="window.open('https://www.figma.com/proto/VgoIcOTvArEFng186JYq82/second?page-id=180%3A32&node-id=181-33&viewport=-17%2C790%2C0.28&t=RYx61bJ1hRRXTSUO-1&scaling=contain&content-scaling=fixed&starting-point-node-id=181%3A33')"
+        >
+          View Prototype
+        </button>
+      </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section class="section">
+      <h2 style="text-align: center;">CASE STUDY</h2>
+      <h2 style="text-align: center;">SMART FOOD BILLING SOFTWARE</h2>
+
+      <h3 STYLE="text-align: center; font-size: 23px;">SYNOPSIS</h3>
+      <div class="list-grid">
+      <div class="list-card">
+      <ol class="synopsis-list" >
+        <li>Problem Statement</li>
+        <li>User Pain Points</li>
+        <li>Current Experience</li>
+        <li>Proposed Solution</li>
+        <li>Design Process</li>
+        <li>Final Design</li>
+      </ol>
+      </div>
+      </div>
+
+      <div class="case-explanations">
+        <h3>1. Problem Statement</h3>
+        <p>
+          In many small and medium-scale hotels, the food billing process still
+          relies on traditional button-based billing machines, where each
+          numeric button corresponds to a specific food item. While this method
+          worked in the past, it has become inefficient in today’s fast-paced
+          environment. Cashiers, especially those newly appointed, are forced to
+          memorize numeric codes for each menu item. This results in frequent
+          billing errors, slower service, and customer dissatisfaction.
+        </p>
+        <p>
+          Updating the system with new food items or price changes is a manual
+          and time-consuming process that often requires technical assistance.
+          The lack of a visual interface makes it even harder to train new staff
+          and maintain consistency during busy hours. This project aims to
+          transform this outdated approach into a visual, touchscreen-based
+          billing experience that is fast, intuitive, and efficient.
+        </p>
+
+        <h3>2. User Pain Points</h3>
+        <p>
+          During field research and observation of hotel billing operations,
+          several key problems were identified among daily users. Cashiers often
+          struggle to memorize item codes without any visual aid, leading to
+          mistakes and confusion. The learning curve for new employees is steep,
+          which causes unnecessary delays in service during their training
+          period. The process of adding or removing food items is complicated
+          and not possible without external help.
+        </p>
+        <p>
+          Additionally, the system offers no live feedback to confirm that the
+          correct items were billed. Since the old machines do not connect to
+          inventory data, items that are out of stock may still be billed.
+          Overall, the entire process feels mechanical, non-intuitive, and
+          outdated in a world where touchscreen technology is common and
+          accessible.
+        </p>
+
+        <h3>3. Current Experience</h3>
+        <p>
+          In the existing process, the cashier operates a button billing
+          machine. Each button is assigned to a food item number that they must
+          recall manually or look up from a printed list. When a customer places
+          an order, the cashier inputs the corresponding numbers, adjusts
+          quantities, and prints the bill.
+        </p>
+        <p>
+          This process involves too many cognitive steps, lacks visual
+          confirmation, and increases the possibility of human errors. During
+          high-demand periods, cashiers may enter the wrong code, leading to
+          billing disputes or incorrect kitchen orders.
+        </p>
+        <p>
+          The current experience is slow, stressful, and not adaptable to new
+          staff or changing menus. There is a strong need for a system that
+          simplifies this experience and makes billing more visual, flexible,
+          and quick.
+        </p>
+
+        <h3>4. Proposed Solution</h3>
+        <p>
+          To address these challenges, I designed the
+          <strong>Smart Food Billing Software</strong>, a web-based billing
+          platform optimized for touchscreen devices such as tablets, desktops,
+          and POS systems. The software replaces numeric buttons with a
+          <strong>visual grid of food images</strong>, each labeled with its
+          name and price. This allows the cashier to simply tap the item, select
+          the quantity, and instantly view the updated bill.
+        </p>
+
+        <div class="sub-points">
+          <p>
+            <strong>Touch-Based Food Selection:</strong> Cashiers can select
+            food items visually by tapping on the image and name instead of
+            memorizing codes, reducing the chance of errors.
+          </p>
+          <p>
+            <strong>Real-Time Bill Display:</strong> As items are added or
+            removed, the bill automatically updates, showing the subtotal, tax,
+            and total in real time.
+          </p>
+          <p>
+            <strong>Payment Options:</strong> Supports both Cash and UPI modes,
+            ensuring flexibility for both traditional and digital payment
+            preferences.
+          </p>
+          <p>
+            <strong>Print Functionality:</strong> Once payment is confirmed, the
+            cashier can tap the Print button to generate a detailed bill within
+            seconds.
+          </p>
+          <p>
+            <strong>Inventory Management:</strong> Food items can be added,
+            removed, or edited with their images, prices, and available stock.
+          </p>
+          <p>
+            <strong>Responsive Design:</strong> The interface adapts to any
+            screen size, allowing the same experience on tablets, touchscreen
+            monitors, or laptops.
+          </p>
+        </div>
+
+        <h3>5. Design Process</h3>
+        <div class="sub-points">
+          <p>
+            <strong>Research and Requirement Analysis:</strong> I began by
+            visiting hotel billing counters and observing how cashiers interact
+            with their machines. Through interviews and real-time observation, I
+            gathered valuable insights into their frustrations and desired
+            improvements.
+          </p>
+          <p>
+            <strong>User Flow Mapping:</strong> After identifying the problems,
+            I created a detailed flow showing how users would move from food
+            selection to final printing. The goal was to minimize steps and
+            reduce decision friction.
+          </p>
+          <p>
+            <strong>Wireframing:</strong> Low-fidelity wireframes were developed
+            manually to plan the layout structure. Focus was placed on large,
+            clear tap zones, organized sections for bill details, and an easy
+            path to payment.
+          </p>
+          <p>
+            <strong>Visual Design:</strong> High-fidelity mockups were developed
+            in Figma using a minimal color scheme. The main accent color,
+            #647F00, was chosen for its modern and refreshing tone. Typography
+            and iconography were refined to ensure maximum legibility.
+          </p>
+          <p>
+            <strong>Prototyping and Interaction Design:</strong> Interactive
+            prototypes were built to simulate real billing behavior.
+            Transitions, micro-interactions, and confirmation prompts were
+            tested to make the process feel smooth and responsive.
+          </p>
+          <p>
+            <strong>User Testing and Feedback:</strong> The prototype was tested
+            by real hotel staff. Feedback revealed the need for slightly larger
+            buttons and clearer payment indicators. These insights led to
+            improvements in button spacing, label contrast, and layout balance.
+          </p>
+        </div>
+
+        <h3>6. Final Design</h3>
+        <p>
+          The final design of
+          <strong>Smart Food Billing Software</strong> delivers a modern,
+          touch-based experience that completely eliminates the limitations of
+          numeric billing. The home screen presents a grid of food items, each
+          with an image, name, and price for instant recognition. When a user
+          taps an item, it appears in the live billing list along with quantity
+          controls and the running total.
+        </p>
+        <p>
+          At the bottom of the interface, users can choose between Cash or UPI
+          payment methods and finalize the process by clicking Print Bill.
+        </p>
+        <p>
+          The clean, visual layout, paired with strong contrast and responsive
+          design, makes the experience smooth on any device. The transition from
+          mechanical buttons to digital visuals represents a major usability
+          upgrade. New staff can learn the system within minutes, while
+          experienced cashiers benefit from faster billing and reduced errors.
+        </p>
+        <p>
+          The <strong>Smart Food Billing Software</strong> successfully bridges
+          the gap between traditional hotel operations and modern UI/UX design,
+          creating a product that is practical, efficient, and visually
+          intelligent.
+        </p>
+
+        <div class="case-images">
+       <!-- Image 1 -->
+         <div class="portfolio-item">
+           <img src="home.png" alt="Billing page UI" />
+          <div class="overlay1">
+            <i class="fa fa-link link-icon" onclick="openModal('modal1')"></i>
+           </div>
+         </div>
+
+      <!-- Image 2 -->
+        <div class="portfolio-item">
+          <img src="payment.png" alt="Stock management UI" />
+         <div class="overlay1">
+          <i class="fa fa-link link-icon" onclick="openModal('modal2')"></i>
+         </div>
+       </div>
+
+  <!-- Image 3 -->
+  <div class="portfolio-item">
+    <img src="payment success.png" alt="Bill details screen" />
+    <div class="overlay1">
+      <i class="fa fa-link link-icon" onclick="openModal('modal3')"></i>
+    </div>
+  </div>
+
+  <!-- Image 4 -->
+  <div class="portfolio-item">
+    <img src="edit food.png" alt="Bill details screen" />
+    <div class="overlay1">
+      <i class="fa fa-link link-icon" onclick="openModal('modal4')"></i>
+    </div>
+  </div>
+
+  <!-- Image 5 -->
+  <div class="portfolio-item">
+    <img src="add new.png" alt="Bill details screen" />
+    <div class="overlay1">
+      <i class="fa fa-link link-icon" onclick="openModal('modal5')"></i>
+    </div>
+  </div>
+
+<!-- ===== Modal for Image 1 ===== -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal1')">&times;</span>
+    <div class="modal-body">
+      <img src="home.png" alt="Billing page UI" class="modal-image" />
+      <div class="modal-text">
+        <h2>Home Page</h2>
+        <p>The Home Page serves as the primary interaction point for billing. Users can effortlessly select food items and adjust their quantities through a clean, touch-based interface. The total amount column shows the total amount for the selected foods. 
+          Once the selections are finalized, users can simply click “Proceed” to navigate to the bill details and payment section, ensuring a smooth and intuitive billing experience.
+</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Modal for Image 2 ===== -->
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal2')">&times;</span>
+    <div class="modal-body">
+      <img src="payment.png" alt="Stock management UI" class="modal-image" />
+      <div class="modal-text">
+        <h2>Bill Details and Payment Method</h2>
+        <p>The Payment Page displays a clear summary of all purchased items, their quantities, and the total amount. Users can easily review their bill, choose a payment method either UPI or Cash and then click “Print” to generate the final bill.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Modal for Image 3 ===== -->
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal3')">&times;</span>
+    <div class="modal-body">
+      <img src="payment success.png" alt="Bill details screen" class="modal-image" />
+      <div class="modal-text">
+        <h2>Done Page</h2>
+        <p>The Done Page represents the final step of the billing flow. Once the user clicks the “Print” button, the connected printer automatically generates the physical bill. 
+          This page provides a seamless transition from digital interaction to a tangible output, ensuring the billing process concludes efficiently and without additional steps for the user.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Modal for Image 4 ===== -->
+<div id="modal4" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal4')">&times;</span>
+    <div class="modal-body">
+      <img src="edit food.png" alt="Bill details screen" class="modal-image" />
+      <div class="modal-text">
+        <h2>Your Foods</h2>
+        <p>The Foods Page serves as the inventory management hub, displaying all food items with their names, prices, and stock status. 
+          Users can easily edit details like item name, price, and availability (Stock-In / Stock-Out) using the Edit button. 
+          After making changes, clicking Save updates the inventory instantly, keeping data accurate and easy to manage.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Modal for Image 5 ===== -->
+<div id="modal5" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('modal5')">&times;</span>
+    <div class="modal-body">
+      <img src="add new.png" alt="Bill details screen" class="modal-image" />
+      <div class="modal-text">
+        <h2>Add New Item</h2>
+        <p>The Add New Item Page lets users quickly add new food items to the inventory by entering the name, price, and upload image. 
+          The image automatically appears on the Home Page for easy selection. 
+          Accessible via the “Add New Item” button, this feature simplifies inventory updates and saves new items with Stock-In status by default.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="summary">
+        <p>The Smart Food Billing Software streamlines hotel billing through a simple, touch-based interface. 
+          Users can select items, manage payments, and print bills effortlessly. 
+          Inventory updates and new item additions are quick and intuitive, creating a smooth, efficient, and user-friendly billing experience.</p>
+</div>
+      </div>
+      
+<div class="center-btn">
+        <button
+          class="project-btn"
+          onclick="window.open('https://www.figma.com/proto/VgoIcOTvArEFng186JYq82/second?page-id=180%3A32&node-id=181-33&viewport=-17%2C790%2C0.28&t=RYx61bJ1hRRXTSUO-1&scaling=contain&content-scaling=fixed&starting-point-node-id=181%3A33')"
+        >
+          View Prototype
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Sanjai Raj. All rights reserved.</p>
+    </footer>
+<script>
+function openModal(id) {
+  document.getElementById(id).style.display = 'block';
+}
+
+function closeModal(id) {
+  document.getElementById(id).style.display = 'none';
+}
+</script>
+  </body>
+</html>

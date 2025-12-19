@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header id="home">
+      <nav>
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Hello, I'm <span class="highlight">Sanjai Raj P</span></h1>
+          <p> A Post Graduate in Computer Applications</p>
+          <div class="social-icons">
+            <a href="https://github.com/sanjairaj-p" target="_blank"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/in/sanjai-raj-p-779475334" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="mailto:sanjairaj2203@gmail.com" target="_blank"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>About Me</h2>
+
+          <div class="about-item">
+            <h3>Who Am I</h3>
+            <p>
+            I’m a fresh Postgraduate in Computer Applications with a strong foundation in HTML, CSS, JavaScript, Python, UI/UX Design, and SQL. I’m passionate about creating clean, user-friendly digital experiences that combine design and functionality. I enjoy learning new technologies and turning ideas into meaningful, interactive solutions.
+            </p>
+          </div>
+
+          <div class="about-item">
+            <h3>What I Do</h3>
+            <p>
+              I design and develop responsive, user-focused web interfaces that combine creativity with clean functionality. Using my skills in HTML, CSS, and JavaScript, I build intuitive front-end experiences, while my knowledge of Python helps me understand and connect the logic behind applications. With a foundation in UI/UX Design, I focus on crafting designs that not only look appealing but also solve real user problems. My approach blends design thinking and technical precision to deliver digital solutions that are both practical and visually engaging.
+            </p>
+          </div>
+
+          <div class="about-item">
+            <h3>My Mission</h3>
+            <p>
+              My mission is to create intuitive, impactful, and accessible digital experiences that make technology feel effortless for everyone. I aim to combine my technical foundation in web development and Python with my creativity in UI/UX Design to build solutions that are both functional and human-centered. As a Postgraduate in Computer Applications, I’m driven to keep learning, evolving, and contributing to projects that turn ideas into purposeful digital realities while adding value to users and businesses alike.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <img src="sam.JPG" alt="Profile Image" />
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <div class="skill">
+          <div class="skill-header">
+            <p>HTML</p>
+            <span class="percent">90%</span>
+          </div>
+          <div class="bar">
+            <div class="progress html"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <p>CSS</p>
+            <span class="percent">80%</span>
+          </div>
+          <div class="bar">
+            <div class="progress css"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <p>JavaScript</p>
+            <span class="percent">60%</span>
+          </div>
+          <div class="bar">
+            <div class="progress js"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <p>UI/UX</p>
+            <span class="percent">80%</span>
+          </div>
+          <div class="bar">
+            <div class="progress ui"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-header">
+            <p>Python</p>
+            <span class="percent">60%</span>
+          </div>
+          <div class="bar">
+            <div class="progress py"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-header">
+            <p>SQL</p>
+            <span class="percent">60%</span>
+          </div>
+          <div class="bar">
+            <div class="progress sql"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>Smart Food Billing Software</h3>
+      <p>A Simplified Hotel Billing Software using food images and intuitive interaction.</p>
+      <button class="project-btn" onclick="openProject('project1.html')">
+        View Project 
+      </button>
+    </div>
+  </div>
+</section>
+
+        <!-- <div class="project-card">
+          <h3>Project Two</h3>
+          <p>A simple to-do app using JavaScript.</p>
+          <button class="project-btn" onclick="openProject('project2.html')">
+            View Project 2
+          </button>
+        </div> -->
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <div class="contact-details">
+        <p><strong>📞 Phone: </strong>+91 8778959114</p>
+        <p><strong>📧 Email: </strong>sanjairaj2203@gmail.com</p>
+        <p><strong>📍 Location: </strong>Vadalur,TamilNadu</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Sanjai Raj. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
